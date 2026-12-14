@@ -1,19 +1,19 @@
+import { Embed, getFile } from "./embed.js"
 import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js"
 
-export class MarkdownBlock extends HTMLElement {
+export class MarkdownBlock extends Embed {
 	constructor () {
 		super()
 		this.create()
 	}
 
 	async create () {
-		let text = this.textContent
-		let src = this.getAttribute("src")
+		this.text = this.textContent
 		this.innerText = ""
 		this.textContent = ""
-		if (src != null) {
-			let res = await fetch(src)
-			text = await res.text()
+		await this.getSourceData()
+		if (this.source != "") {
+			await this.getSourceData()
 		}
 		this.writeMd(text)
 	}

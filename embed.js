@@ -7,17 +7,42 @@ export async function getFile (source) {
 	return await res.text()
 }
 
-export class DomEmbed extends HTMLElement {
+export class Embed extends HTMLElement {
+	source
+	text
+	constructor () {
+		super()
+		this.source = this.getAttribute("src") ?? ""
+	}
+
+	async getSourceData () {
+		this.text = await getFile(this.source)
+	}
+}
+
+export class DomEmbed extends Embed {
 	constructor () {
 		super()
 		this.create()
 	}
 
 	async create () {
-		let src = this.getAttribute("src") ?? ""
-		let html = await getFile(src)
-		this.innerHTML = html
+		await this.getSourceData()
+		this.innerHTML = this.text
+	}
+}
+
+export class TextEmbed extends Embed {
+	constructor () {
+		super()
+		this.create()
+	}
+
+	async create () {
+		await this.getSourceData()
+		this.innerText = this.text
 	}
 }
 
 customElements.define("dom-embed", DomEmbed)
+customElements.define("text-embed", TextEmbed)
