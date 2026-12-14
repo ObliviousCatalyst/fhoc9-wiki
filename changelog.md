@@ -9,4 +9,5 @@
 - remembered i have other work to do
 - fixed scrollbar colors
 - updated system for embedding
+- added homepage button to nav
 - updated the changelog
