@@ -1,3 +1,12 @@
+export const defaultStyle = new CSSStyleSheet()
+await defaultStyle.replace(
+	`
+	text-embed, auto-markdown {
+		display: block;
+	}
+	`
+)
+document.adoptedStyleSheets.push(defaultStyle)
 /**
  * get a file
  * @param {string} source 

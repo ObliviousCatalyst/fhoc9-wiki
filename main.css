@@ -23,7 +23,7 @@
 	--faded-copper-orange: #ff9999;
 }
 
-html,body {
+html, body {
 	display: flex;
 	flex-direction: column;
 	min-width: 100%;
@@ -138,7 +138,7 @@ button {
 
 .quote-block {
 	color: yellow;
-	margin-left: 20svh;
+	margin-left: 15svw;
 }
 
 .image-block {
