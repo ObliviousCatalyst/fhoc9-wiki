@@ -1,0 +1,14 @@
+COPYING FILES...
+C:\sys\hub\transmit\infect.exe
+C:\sys\hub\abs\ABS_TRN.exe
+C:\abs\utils\halt.exe
+C:\abs\utils\replicator.dll
+C:\sys\trn\abs\gfx\all.res
+C:\admin\override.key
+C:\boot\patcher.dll
+WARNING - C:\boot\loader.exe ALREADY EXISTS, REPLACE (Yes/No)?
+Yes
+C:\boot\loader.exe
+C:\abs\utils\autoupdate.exe
+Transmission of ABS_TRN was successful. System will now Restart.
+W E L C O M E N E W H O S T
