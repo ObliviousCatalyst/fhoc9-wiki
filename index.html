@@ -3,9 +3,9 @@
 	<head>
 		<meta charset="UTF-8">
 		<title>FHoC9 wiki</title>
-		<link rel="stylesheet" href="reset.css">
+		<!-- <link rel="stylesheet" href="reset.css"> -->
 		<link rel="stylesheet" href="main.css">
-		<link rel="stylesheet" href="nav.css">
+		<!-- <link rel="stylesheet" href="nav.css"> -->
 		<style>html,body{align-items: normal;}</style>
 		<script type="module" src="index.js"></script>
 	</head>
@@ -14,12 +14,10 @@
 			<h1 class="welcome">welcome to the</h1><p class="smol-text">unofficial</p><h1 class="welcome">FHoC9 wiki</h1>
 		</div>
 		<p>this wiki was made by Oblivious Catalyst with help from TrexRobot</p>
-		<div class="nav">
-			
-		</div>
+		<dom-embed src="nav.html"></dom-embed>
 		<div id="changelog-div">
 			<h2>recent site changes:</h2>
-			<md id="changelog"></md>
+			<auto-markdown src="changelog.md"></auto-markdown>
 		</div>
 	</body>
 </html>

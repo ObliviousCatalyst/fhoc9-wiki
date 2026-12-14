@@ -1,7 +1,5 @@
-import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js"
-
 /**
- * get a md file
+ * get a file
  * @param {string} source 
  */
 export async function getFile (source) {
@@ -9,29 +7,17 @@ export async function getFile (source) {
 	return await res.text()
 }
 
-/**
- * embed markdown text
- * @param {HTMLElement | string} element 
- * @param {string} text 
- */
-export async function mdRend (element, mdtext) {
-	let elem
-	if (typeof element === "string") {
-		elem = document.getElementById(element) 
+export class DomEmbed extends HTMLElement {
+	constructor () {
+		super()
+		this.create()
 	}
-	else if (element instanceof HTMLElement) {
-		elem = element
+
+	async create () {
+		let src = this.getAttribute("src") ?? ""
+		let html = await getFile(src)
+		this.innerHTML = html
 	}
-	else {
-		throw new TypeError("element must be a string or HTMLElement")
-	}
-	elem.innerHTML = marked.parse(mdtext)
 }
 
-export async function navEmbed () {
-	let navText = await getFile("/fhoc9-wiki/nav.html")
-	let navs = document.getElementsByClassName("nav")
-	for (let nav of navs) {
-		nav.innerHTML = navText
-	}
-}
+customElements.define("dom-embed", DomEmbed)

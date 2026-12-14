@@ -1,3 +1,2 @@
-import { getFile, mdRend, navEmbed } from "./embed.js"
-getFile("changelog.md").then((text) => mdRend("changelog",text))
-navEmbed()
+import "./embed.js"
+import "./markdown.js"

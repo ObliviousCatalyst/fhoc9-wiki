@@ -8,4 +8,5 @@
 - considered re-writing several pages
 - remembered i have other work to do
 - fixed scrollbar colors
+- updated system for embedding
 - updated the changelog
