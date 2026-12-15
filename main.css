@@ -99,7 +99,7 @@ p, text-embed {
 	font-variant-ligatures: none;
 }
 
-h2,h3,h4,h5 {
+h2, h3, h4, h5 {
 	font-family: "vhs";
 	font-weight: 100;
 }
@@ -110,6 +110,26 @@ h2 {
 
 h3 {
 	font-size: 120%;
+}
+
+a {
+	color: blue;
+}
+
+a:hover {
+	color: #6060ff;
+}
+
+a:active {
+	color: yellow;
+}
+
+a:visited {
+	color: blueviolet;
+}
+
+a:visited:active {
+	color: rgb(167, 98, 232);
 }
 
 button, .btn-link {
@@ -135,7 +155,6 @@ button, .btn-link {
 	box-sizing: border-box;
 }
 
-
 button:hover, .btn-link:hover {
 	background-color: var(--neon-copper-orange);
 	color: black;
@@ -152,10 +171,6 @@ button:active, .btn-link:active {
 	margin-left: 5%;
 	margin-right: 5%;
 }
-
-/* .nav-btn {
-	
-} */
 
 .text-block {
 	width: 80%;
