@@ -35,6 +35,7 @@ html, body {
 	font-weight: 400;
 	align-items: center;
 	scrollbar-color: var(--neon-copper-orange) black;
+	box-sizing: border-box;
 }
 
 h1 {
@@ -58,6 +59,7 @@ h1 {
 	background-image: linear-gradient(var(--neon-copper-orange), var(--faded-copper-orange)) !important;
 	background-clip: text;
 	flex-wrap: wrap;
+	box-sizing: border-box;
 }
 
 .welcome {
