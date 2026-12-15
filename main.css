@@ -120,7 +120,7 @@ a:hover {
 	color: #6060ff;
 }
 
-a:active {
+a:active, a:visited:active {
 	color: yellow;
 }
 
@@ -132,7 +132,7 @@ a:visited:hover {
 	color: rgb(167, 98, 232);
 }
 
-button, .btn-link {
+button, .btn-link, .btn-link:visited {
 	appearance: auto;
 	font-family: "fira code";
 	background-color: black;
@@ -155,7 +155,7 @@ button, .btn-link {
 	box-sizing: border-box;
 }
 
-button:hover, .btn-link:hover {
+button:hover, .btn-link:hover, .btn-link:visited:hover {
 	background-color: var(--neon-copper-orange);
 	color: black;
 }
@@ -163,14 +163,6 @@ button:hover, .btn-link:hover {
 button:active, .btn-link:active {
 	background-color: yellow;
 	border-color: yellow;
-	color: black;
-}
-
-.btn-link:visited {
-	color: var(--neon-copper-orange);
-}
-
-.btn-link:visited:hover {
 	color: black;
 }
 
