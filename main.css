@@ -96,6 +96,7 @@ p, text-embed {
 	margin-left: 10%;
 	margin-right: 10%;
 	line-height: 1.2em;
+	font-variant-ligatures: none;
 }
 
 h2,h3,h4,h5 {
