@@ -128,7 +128,7 @@ a:visited {
 	color: blueviolet;
 }
 
-a:visited:active {
+a:visited:hover {
 	color: rgb(167, 98, 232);
 }
 
@@ -168,6 +168,10 @@ button:active, .btn-link:active {
 
 .btn-link:visited {
 	color: var(--neon-copper-orange);
+}
+
+.btn-link:visited:hover {
+	color: black;
 }
 
 .nav {
