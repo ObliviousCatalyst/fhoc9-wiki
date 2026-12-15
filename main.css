@@ -166,6 +166,10 @@ button:active, .btn-link:active {
 	color: black;
 }
 
+.btn-link:visited {
+	color: var(--neon-copper-orange);
+}
+
 .nav {
 	background-color: gray;
 	margin-left: 5%;
