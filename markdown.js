@@ -15,7 +15,7 @@ export class MarkdownBlock extends Embed {
 		if (this.source != "") {
 			await this.getSourceData()
 		}
-		this.writeMd(text)
+		this.writeMd(this.text)
 	}
 
 	/**
