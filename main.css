@@ -1,5 +1,5 @@
-@import url(./nav.css);
 @import url(./reset.css);
+@import url(./nav.css);
 
 @font-face {
 	font-family: "fira code";
@@ -112,9 +112,24 @@ h3 {
 
 button {
 	font-family: "fira code";
+	background-color: black;
+	color: var(--neon-copper-orange);
+	border-color: var(--neon-copper-orange);
+	flex: 1;
+	border-style: solid;
+	border-width: 0.25vh;
+	cursor: pointer;
+}
+
+button:hover {
 	background-color: var(--neon-copper-orange);
 	color: black;
-	border: 0px;
+}
+
+button:active {
+	background-color: yellow;
+	border-color: yellow;
+	color: black;
 }
 
 .nav {
@@ -123,14 +138,9 @@ button {
 	margin-right: 5%;
 }
 
-.nav-btn {
-	background-color: black;
-	color: var(--neon-copper-orange);
-	border-color: var(--neon-copper-orange);
-	flex: 1;
-	border-style: solid;
-	border-width: 0.25vh;
-}
+/* .nav-btn {
+	
+} */
 
 .text-block {
 	width: 80%;
