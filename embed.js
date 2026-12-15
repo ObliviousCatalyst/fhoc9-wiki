@@ -1,12 +1,7 @@
-export const defaultStyle = new CSSStyleSheet()
-await defaultStyle.replace(
-	`
-	text-embed, auto-markdown {
-		display: block;
-	}
-	`
-)
+import defaultStyle from "./custom-elements.css" with { type: "css"}
+
 document.adoptedStyleSheets.push(defaultStyle)
+
 /**
  * get a file
  * @param {string} source 
