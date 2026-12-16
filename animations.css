@@ -1,0 +1,30 @@
+@property --pulse {
+	syntax: "<percentage>";
+	inherits: false;
+	initial-value: 0%;
+}
+
+@property --pulse-inv {
+	syntax: "<percentage>";
+	inherits: false;
+	initial-value: 0%;
+}
+
+@keyframes pulse {
+	from {
+		--pulse: var(--pulse-lower);
+	}
+
+	/* 70% {
+		--pulse: calc(var(--pulse-lower) + (var(--pulse-upper) - var(--pulse-lower)) * 0.4);
+	} */
+
+	to {
+		--pulse: var(--pulse-upper);
+	}
+}
+
+:root {
+	--pulse-lower: 0%;
+	--pulse-upper: 100%;
+}

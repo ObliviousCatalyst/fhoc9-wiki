@@ -1,5 +1,6 @@
 @import url(./reset.css);
 @import url(./nav.css);
+@import url(./animations.css);
 
 @font-face {
 	font-family: "fira-code";
@@ -21,6 +22,7 @@
 :root {
 	--neon-copper-orange: #ff9000;
 	--faded-copper-orange: #ff9999;
+	--rose-copper: #ff5e53;
 }
 
 html, body {
@@ -48,6 +50,9 @@ h1 {
 }
 
 #titlecard {
+	--pulse-lower: 30%;
+	--pulse-upper: 70%;
+	--pulse-inv: calc(var(--pulse-upper) - var(--pulse));
 	display: flex;
 	flex-direction: row;
 	height: 10%;
@@ -56,10 +61,14 @@ h1 {
 	padding: 2%;
 	color: transparent;
 	font-weight: 100;
-	background-image: linear-gradient(var(--neon-copper-orange), var(--faded-copper-orange)) !important;
+	background-image: linear-gradient(
+		var(--neon-copper-orange) var(--pulse-inv),
+		color-mix(in oklch, var(--faded-copper-orange), var(--rose-copper) var(--pulse)) 
+	) !important;
 	background-clip: text;
 	flex-wrap: wrap;
 	box-sizing: border-box;
+	animation: pulse 2s ease-in-out alternate infinite;
 }
 
 .welcome {
