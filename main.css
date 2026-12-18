@@ -171,7 +171,7 @@ button:hover, .btn-link:hover, .btn-link:visited:hover {
 	color: black;
 }
 
-button:active, .btn-link:active {
+button:active, .btn-link:active, .btn-link:visited:active {
 	background-color: yellow;
 	border-color: yellow;
 	color: black;
